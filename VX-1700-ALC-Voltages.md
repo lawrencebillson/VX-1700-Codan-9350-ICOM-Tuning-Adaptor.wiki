@@ -12,3 +12,8 @@ I used the following equipment:
 To generate the RF signal, I grounded the "TX REQ" pin on the ACC port. 
 
 # Test results
+## High power (100w)
+
+## Medium power (50w)
+
+## Low power (10w)

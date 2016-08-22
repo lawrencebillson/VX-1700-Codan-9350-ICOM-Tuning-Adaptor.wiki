@@ -4,7 +4,8 @@ This will normally require an isolated DC/DC converter to generate the negative 
 
 # Test setup
 I used the following equipment:
-* VX-1700 - set to 100W on 14Mhz RF power meter (reads 99-100 with no ALC bias)
+* VX-1700 - set to 100W on 14Mhz
+* RF power meter (reads 99-100 with no ALC bias)
 * Dry dummy load
 * Bench power supply, set to apply negative voltage to the ALC line
 

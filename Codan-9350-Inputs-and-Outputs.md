@@ -14,4 +14,11 @@ From the [9350 information page](http://www.hfradiosales.com.au/codan_%20barrett
  
 
 
-What does that actually mean?
+## Tune
+?
+
+## Scan
+?
+
+## Tuned indicator
+?

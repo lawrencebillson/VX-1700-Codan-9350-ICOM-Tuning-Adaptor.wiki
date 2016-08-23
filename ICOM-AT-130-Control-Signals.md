@@ -1,5 +1,5 @@
 # Control
-There are control four wires:
+There are four control wires:
 
 * + voltage - 13.8v into the tuner
 * Ground

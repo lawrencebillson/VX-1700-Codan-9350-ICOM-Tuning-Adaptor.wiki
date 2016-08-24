@@ -8,21 +8,22 @@ Plan is to use an ATTiny85. I'll probably knock up a prototype with an Arduino.
 
 # IO
 From the Codan radio:
-* TUNE = Input and Output
-* IND = Tuning indicator
+* TUNE = Input and output (normally pulled to +5 from the Codan)
+* IND = Input to the radio (normally pulled to +5 from the Codan)
 
 From the AT-130
-* Start = Start tuning
-* Key = Send CW to me please!
+* Start = Start tuning (normally pulled to +5v from the AT-130)
+* Key = Send CW to me please (open collector, seems to need an external pullup resistor)
 
 # Pseudocode
 Loop forever:
 * Wait for TUNE = low
+1. Set TUNE and IND to be outputs
 1. Set TUNE = low
 2. Set IND = low
 3. Set START = low for 20ms
 * Wait (while KEY = low) and (timer is less than 15 seconds)
-* If timer is longer than 15 seconds:
+* If timer is longer than 10 seconds:
 1. Set TUNE= high
 2. Sleep 50ms
 3. Set IND = high
@@ -30,6 +31,9 @@ Loop forever:
 1. Set IND = high
 2. Sleep 50ms
 3. Set TUNE = high
+* Sleep for 500ms
+* Set TUNE and IND to be inputs
+* end loop
 
 
   

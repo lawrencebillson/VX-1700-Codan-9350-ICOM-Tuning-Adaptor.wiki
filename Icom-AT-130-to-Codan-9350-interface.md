@@ -16,23 +16,24 @@ From the AT-130
 * Key = Send CW to me please (open collector, seems to need an external pullup resistor)
 
 # Pseudocode
+
 Loop forever:
-* Wait for TUNE = low
+* Does TUNE = low ?
      1. Set TUNE and IND to be outputs
      2. Set TUNE = low
      3. Set IND = low
      4. Set START = low for 20ms
-     5. Wait (while KEY = low) and (timer is less than 15 seconds)
-* If timer is longer than 10 seconds:
-     1. Set TUNE= high
-     2. Sleep 50ms
-     3. Set IND = high
-* If timer is shorter than 15 seconds:
-     1. Set IND = high
-     2. Sleep 50ms
-     3. Set TUNE = high
-* Sleep for 500ms
-* Set TUNE and IND to be inputs
+     5. Wait (while KEY = low) and (timer is less than 10 seconds)
+     6. If timer is longer than 10 seconds:
+          1. Set TUNE= high
+          2. Sleep 50ms
+          3. Set IND = high
+     7. If timer is shorter than 10 seconds:
+          1. Set IND = high
+          2. Sleep 50ms
+          3. Set TUNE = high
+     8. Sleep for 500ms
+     9. Set TUNE and IND to be inputs
 * end loop
 
 

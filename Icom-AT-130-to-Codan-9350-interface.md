@@ -18,19 +18,19 @@ From the AT-130
 # Pseudocode
 Loop forever:
 * Wait for TUNE = low
-1. Set TUNE and IND to be outputs
-1. Set TUNE = low
-2. Set IND = low
-3. Set START = low for 20ms
-* Wait (while KEY = low) and (timer is less than 15 seconds)
+     1. Set TUNE and IND to be outputs
+     2. Set TUNE = low
+     3. Set IND = low
+     4. Set START = low for 20ms
+     5. Wait (while KEY = low) and (timer is less than 15 seconds)
 * If timer is longer than 10 seconds:
-1. Set TUNE= high
-2. Sleep 50ms
-3. Set IND = high
+     1. Set TUNE= high
+     2. Sleep 50ms
+     3. Set IND = high
 * If timer is shorter than 15 seconds:
-1. Set IND = high
-2. Sleep 50ms
-3. Set TUNE = high
+     1. Set IND = high
+     2. Sleep 50ms
+     3. Set TUNE = high
 * Sleep for 500ms
 * Set TUNE and IND to be inputs
 * end loop

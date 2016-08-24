@@ -4,7 +4,8 @@ So I only need to build a single interface for my VX-1700, I'm standardising on 
 This has a side benefit - I'll be able to use my AT-130 directly with an old Codan radio I have. Neat.
 
 # Hardware
-Plan is to use an ATTiny85. I'll probably knock up a prototype with an Arduino.
+This hasn't been tested, but I'm planning on testing based on this schematic:
+![Schematic for AT-130 to Codan 8528 9323 NGT HF radio](https://raw.githubusercontent.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/master/Icom-AT-130-to-Codan-HF-Radio-Tuner-Adaptor.png)
 
 # IO
 From the Codan radio:

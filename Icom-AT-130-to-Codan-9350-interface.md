@@ -7,6 +7,8 @@ This has a side benefit - I'll be able to use my AT-130 directly with an old Cod
 This hasn't been tested, but I'm planning on testing based on this schematic:
 ![Schematic for AT-130 to Codan 8528 9323 NGT HF radio](https://raw.githubusercontent.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/master/Icom-AT-130-to-Codan-HF-Radio-Tuner-Adaptor.png)
 
+This is designed in Upverter - feel free to fork the project if you like. The link is here: [Upverter Project](https://upverter.com/lawrencebillson/82cf78b241895d50/Icom-AT-130-to-Codan-HF-Radio-Tuner-Adaptor/)
+
 # IO
 From the Codan radio:
 * TUNE = Input and output (normally pulled to +5 from the Codan)

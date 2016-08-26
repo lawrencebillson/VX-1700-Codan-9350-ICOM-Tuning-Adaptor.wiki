@@ -20,7 +20,7 @@ From the AT-130
 # Software
 
 Software is in the repo - it works but needs some enhancements:
-* Add some kind of timer/counter while in a tuning cycle - if it takes more than 10 seconds, stop trying indicate a fault to the Codan
+* Add some kind of timer/counter while in a tuning cycle - if it takes more than 10 seconds, stop trying and indicate a fault to the Codan
 * Remove the debugging serial stuff
 * Add better signals on the LED to indicate pass/fail conditions
 * Change the pin numbers in the #define statements to suit the ATTINY85

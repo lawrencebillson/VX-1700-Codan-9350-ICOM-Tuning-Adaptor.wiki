@@ -17,3 +17,6 @@ The AT-130 has the 'preset' switched in the off position.
 
 # RF
 While tuning, power is supposed to be reduced to less than 10w. I'm tempted to connect the 'key' signal to the ALC voltage generator, thus ensuring that the radio will never overload the un-tuned tuner. 
+
+# Official documentation
+The official manual is here: [http://www.icom.co.jp/world/support/download/manual/pdf/AT-130_Eng_4.pdf](http://www.icom.co.jp/world/support/download/manual/pdf/AT-130_Eng_4.pdf)

@@ -16,9 +16,9 @@ From the Codan radio:
 
 From the AT-130
 * Start = Start tuning (normally pulled to +5v from the AT-130)
-* Key = Send CW to me please (open collector, seems to need an external pullup resistor)
+* Key = Send CW to me please (open collector, using the internal weak pullup resistor)
 
-# Pseudocode
+# Software
 
 Software is in the repo - it works but needs some enhancements:
 * Add some kind of timer/counter while in a tuning cycle - if it takes more than 10 seconds, stop trying indicate a fault to the Codan

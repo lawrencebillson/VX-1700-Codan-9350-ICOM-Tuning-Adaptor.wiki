@@ -20,27 +20,11 @@ From the AT-130
 
 # Pseudocode
 
-Loop forever:
-* Does TUNE = low ?
-     1. Set TUNE and IND to be outputs
-     2. Set TUNE = low
-     3. Set IND = low
-     4. Set START = low for 20ms
-     5. Wait (while KEY = low) and (timer is less than 10 seconds)
-          1. Flash the status LED slowly
-     6. If timer is longer than 10 seconds (tune fail):
-          1. Set TUNE= high
-          2. Sleep 50ms
-          3. Set IND = high
-          4. Blink the LED fast (use the PWM?)
-     7. If timer is shorter than 10 seconds:
-          1. Set IND = high
-          2. Sleep 50ms
-          3. Set TUNE = high
-          4. Set the LED on
-     8. Sleep for 500ms
-     9. Set TUNE and IND to be inputs
-* end loop
+Software is in the repo - it works but needs some enhancements:
+* Add some kind of timer/counter while in a tuning cycle - if it takes more than 10 seconds, stop trying indicate a fault to the Codan
+* Remove the debugging serial stuff
+* Add better signals on the LED to indicate pass/fail conditions
+* Change the pin numbers in the #define statements to suit the ATTINY85
 
 
   

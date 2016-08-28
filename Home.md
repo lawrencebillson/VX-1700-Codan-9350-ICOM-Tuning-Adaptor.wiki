@@ -14,7 +14,7 @@ So far I've done some research into the gear:
 * [Codan 9350 signals and tuning sequence](https://github.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/wiki/Codan-9350-Inputs-and-Outputs)
 
 Achievements:
-* Made the AT-130 behave like a Codan 9350. [Details here](https://github.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/wiki/Icom-AT-130-to-Codan-9350-interface)
+* Made the AT-130 behave like a Codan 9350. [Details here](https://github.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/wiki/Icom-AT-130-to-Codan-9350-converter)
 
 ## The to-do list
 Next on my to-do list:

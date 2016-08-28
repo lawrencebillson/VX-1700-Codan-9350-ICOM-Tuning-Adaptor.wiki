@@ -18,7 +18,14 @@ To/from the Codan 9350:
 * TUNE - Starts the tuning cycle, indicates completion
 * IND - Indicates completion status
 
+Misc:
+* Status LED
+* Power in / out
+
 ## Hardware
-TBA - This hasn't even been prototyped or tested yet
+Some design decisions:
+* How do I generate negative voltage?
+     * Charge pump - drive it from a PWM pin on my micro?
+     * DC-DC converter 
 
 ## Pseudocode

@@ -23,9 +23,8 @@ Misc:
 * Power in / out
 
 ## Hardware
-Some design decisions:
-* How do I generate negative voltage?
-     * Charge pump - drive it from a PWM pin on my micro?
-     * DC-DC converter 
+Currently in development! 
+
+![](https://raw.githubusercontent.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/master/Vertex-Standard-VX-1700-to-Codan-9350-Interface.png)
 
 ## Pseudocode

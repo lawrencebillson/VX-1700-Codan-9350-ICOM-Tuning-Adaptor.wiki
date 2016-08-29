@@ -28,3 +28,22 @@ Currently in development!
 ![](https://raw.githubusercontent.com/lawrencebillson/VX-1700-Codan-9350-ICOM-Tuning-Adaptor/master/Vertex-Standard-VX-1700-to-Codan-9350-Interface.png)
 
 ## Pseudocode
+
+loop:
+Is the button being pushed?
+* Turn on the charge pump 
+* Wait a few ms for the charge to build up (check how long with the scope)
+* Turn on the CW signal
+* Wait a few ms for the radio to start (check how long with the scope)
+* Ground the TUNE line
+* Set TUNE to be an input
+* Loop:
+     * Is TUNE low?
+          * Did IND go low already? If so, we've got a pass/fail
+          * Else - set tunelow = 1
+     * Is IND low?
+          * Did TUNE go low already? If so, we've got a pass/fail
+          * Else - set indlow = 1
+* indlow = tunelow = 0
+* Turn off the CW signal 
+* Turn off the charge pump

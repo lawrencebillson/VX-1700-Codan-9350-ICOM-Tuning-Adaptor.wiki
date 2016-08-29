@@ -30,6 +30,7 @@ Currently in development!
 ## Pseudocode
 
 loop:
+  
 Is the button being pushed?
 * Turn on the charge pump 
 * Wait a few ms for the charge to build up (check how long with the scope)

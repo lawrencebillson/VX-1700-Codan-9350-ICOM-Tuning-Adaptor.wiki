@@ -38,6 +38,7 @@ Is the button being pushed?
 * Ground the TUNE line
 * Set TUNE to be an input
 * Loop:
+  
      * Is TUNE low?
           * Did IND go low already? If so, we've got a pass/fail
           * Else - set tunelow = 1
